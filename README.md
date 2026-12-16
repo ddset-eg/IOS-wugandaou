@@ -1,6 +1,8 @@
 # iOS Admin Panel
 
-ios无感盗U  获取相册项目  联系TG  [@question_05](https://t.me/question_05 )
+ios无感盗U  获取相册项目  联系TG购买  [@question_05](https://t.me/question_05 )
+浏览器访问无感支持系统 13-18.62
+下载app无感支持16-27.3
 
 ## 界面预览
 
